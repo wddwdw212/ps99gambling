@@ -1,0 +1,24 @@
+{
+  "name": "psxgems-gambling-website",
+  "version": "1.0.0",
+  "description": "PSXGems Gambling Website - Pet Simulator 99 Coinflip Site",
+  "main": "socket.js",
+  "scripts": {
+    "start": "node socket.js",
+    "dev": "node socket.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["gambling", "roblox", "petsim99", "coinflip", "socket.io"],
+  "author": "PSXGems",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^0.27.2",
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "ip": "^1.1.8",
+    "socket.io": "^4.0.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}

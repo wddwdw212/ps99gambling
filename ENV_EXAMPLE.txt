@@ -1,0 +1,47 @@
+==============================================
+RENDER DEPLOYMENT - ENVIRONMENT VARIABLES
+==============================================
+Bu dosyadaki değişkenleri Render Dashboard'a ekleyin
+Render Dashboard > Environment > Add Variables
+==============================================
+
+----- TEMEL AYARLAR -----
+NODE_ENV=production
+PORT=10000
+
+----- DOMAIN AYARLARI -----
+Render'da deploy ettikten sonra otomatik verilen domain'leri buraya yazın
+Örnek: https://psxgems-app.onrender.com
+APP_URL=https://your-app-name.onrender.com
+WEBSOCKET_URL=https://your-app-name.onrender.com
+
+----- GÜVENLİK -----
+MUTLAKA DEĞİŞTİRİN! Güçlü bir random string kullanın
+Terminal'de oluşturun: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+SECRET_KEY=YOUR_SUPER_SECRET_KEY_CHANGE_THIS_NOW_123456789
+
+----- VERİTABANI -----
+Render PostgreSQL/MySQL kullanıyorsanız Render otomatik sağlar
+MySQL için:
+DB_HOST=localhost
+DB_USER=psxgems_user
+DB_PASSWORD=PSXGems2024!Strong
+DB_NAME=psxgems_gambling
+
+----- DISCORD -----
+DISCORD_WEBHOOK_URL=https://discord.com/api/webhooks/1297874518874001488/GCy3TlYVj3OgOak0uR5-_GJK0OO-VZ9uiSmZel_g5di9XTd3YfICByoQDar7XoJ6IeQE
+DISCORD_INVITE_URL=https://discord.gg/jXjNKqhJwK
+
+----- ROBLOX API -----
+Opsiyonel: Rate limiting için
+ROBLOX_API_TIMEOUT=3
+ROBLOX_API_CACHE_TIME=3600
+
+==============================================
+RENDER'DA AYARLAMA:
+1. Render Dashboard > Environment > Add Variables
+2. Bu değişkenleri tek tek ekleyin
+3. SECRET_KEY'i mutlaka değiştirin!
+4. APP_URL ve WEBSOCKET_URL'i Render'ın verdiği URL ile güncelleyin
+==============================================
+

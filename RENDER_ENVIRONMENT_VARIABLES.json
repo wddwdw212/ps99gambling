@@ -1,0 +1,113 @@
+{
+  "RENDER_ENVIRONMENT_VARIABLES": {
+    "description": "Render Dashboard > Environment > Add Variables bölümüne eklenecek değişkenler",
+    "instructions": "Bu JSON dosyasındaki tüm değişkenleri Render Dashboard'da Environment Variables olarak ekleyin",
+    
+    "variables": {
+      "NODE_ENV": {
+        "value": "production",
+        "description": "Node.js ortamı"
+      },
+      
+      "PORT": {
+        "value": "10000",
+        "description": "Render otomatik port atar, ama bu değeri de ekleyin"
+      },
+      
+      "SECRET_KEY": {
+        "value": "6deaf7c96aba1e60cb78c7135357f7cc73823055e0b30f60d3794a9fadaec6ce",
+        "description": "GÜVENLİK ANAHTARI - Socket.io ve PHP arasında güvenli iletişim için",
+        "important": "Bu key otomatik oluşturuldu, güvenli!"
+      },
+      
+      "APP_URL": {
+        "value": "https://psxgems-app.onrender.com",
+        "description": "Ana site URL'i - Deploy sonrası Render'ın verdiği URL ile değiştirin",
+        "note": "Deploy edildikten sonra Render'ın verdiği gerçek URL'i buraya yazın"
+      },
+      
+      "WEBSOCKET_URL": {
+        "value": "https://psxgems-app.onrender.com",
+        "description": "WebSocket server URL'i - APP_URL ile aynı olacak",
+        "note": "Deploy edildikten sonra Render'ın verdiği gerçek URL'i buraya yazın"
+      },
+      
+      "DB_HOST": {
+        "value": "localhost",
+        "description": "Veritabanı sunucu adresi",
+        "note": "PlanetScale kullanıyorsanız: aws.connect.psdb.cloud"
+      },
+      
+      "DB_USER": {
+        "value": "psxgems_user",
+        "description": "Veritabanı kullanıcı adı"
+      },
+      
+      "DB_PASSWORD": {
+        "value": "PSXGems2024!Strong",
+        "description": "Veritabanı şifresi - MUTLAKA DEĞİŞTİRİN!",
+        "important": "Production'da güçlü bir şifre kullanın"
+      },
+      
+      "DB_NAME": {
+        "value": "psxgems_gambling",
+        "description": "Veritabanı adı"
+      },
+      
+      "DISCORD_WEBHOOK_URL": {
+        "value": "https://discord.com/api/webhooks/1297874518874001488/GCy3TlYVj3OgOak0uR5-_GJK0OO-VZ9uiSmZel_g5di9XTd3YfICByoQDar7XoJ6IeQE",
+        "description": "Discord webhook URL'i - Bildirimler için"
+      },
+      
+      "DISCORD_INVITE_URL": {
+        "value": "https://discord.gg/jXjNKqhJwK",
+        "description": "Discord sunucu davet linki"
+      },
+      
+      "ROBLOX_API_TIMEOUT": {
+        "value": "3",
+        "description": "Roblox API timeout süresi (saniye)"
+      },
+      
+      "ROBLOX_API_CACHE_TIME": {
+        "value": "3600",
+        "description": "Roblox API cache süresi (saniye)"
+      }
+    },
+    
+    "deployment_steps": [
+      "1. Render Dashboard'a git: https://dashboard.render.com",
+      "2. New + > Web Service seç",
+      "3. GitHub repository'nizi bağla",
+      "4. Environment sekmesine git",
+      "5. Bu JSON'daki her değişkeni tek tek ekle",
+      "6. SECRET_KEY değiştirilmiş durumda (güvenli)",
+      "7. APP_URL ve WEBSOCKET_URL'i deploy sonrası güncelle",
+      "8. Deploy et!"
+    ],
+    
+    "important_notes": [
+      "SECRET_KEY otomatik oluşturuldu ve güvenli",
+      "APP_URL ve WEBSOCKET_URL deploy sonrası güncellenecek",
+      "DB_PASSWORD production'da değiştirilmeli",
+      "Tüm değişkenler environment variable olarak eklenmeli",
+      "Render otomatik SSL sağlar, manuel sertifika gerekmez"
+    ],
+    
+    "database_options": {
+      "planetscale": {
+        "description": "Ücretsiz MySQL (5GB limit)",
+        "url": "https://planetscale.com",
+        "host_example": "aws.connect.psdb.cloud"
+      },
+      "render_mysql": {
+        "description": "Render MySQL ($7/month)",
+        "host_example": "Render otomatik sağlar"
+      },
+      "external_mysql": {
+        "description": "Kendi MySQL sunucunuz",
+        "host_example": "your-server-ip"
+      }
+    }
+  }
+}
